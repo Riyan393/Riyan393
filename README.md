@@ -41,7 +41,7 @@
 
 ## 📚 Featured Projects
 
-### 🔮 [Cryptocurrency Price Forecasting with ML](https://github.com/Riyan393/Data-Analysis-Project)
+### 🔮 [Cryptocurrency Price Forecasting with ML](https://github.com/Riyan393/Blockchain-Cryptocurrency-Price-Forecasting-ML)
 > MSc Dissertation — Benchmarked 12 ML & deep learning models (Bayesian Ridge, LSTM, GRU, 1D CNN, Random Forest and more) to forecast Bitcoin & Ethereum prices. **Bayesian Ridge achieved the highest accuracy** across R², MAE, and RMSE metrics.
 
 `Python` `Scikit-learn` `TensorFlow` `Pandas` `Jupyter` `Time-Series` `Deep Learning`

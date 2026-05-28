@@ -46,6 +46,11 @@
 
 `Python` `Scikit-learn` `TensorFlow` `Pandas` `Jupyter` `Time-Series` `Deep Learning`
 
+### 🧪 [COVID-19 Tweet Sentiment Analysis — EID3 in Apache Spark](https://github.com/Riyan393/Data-Analysis-Project2)
+> Built a novel Enhanced ID3 (EID3) decision tree classifier in a distributed Apache Spark/HDFS environment to classify COVID-19 tweets by sentiment polarity. **Achieved 88.82% accuracy**, outperforming KNN, SVM, Logistic Regression, and standard ID3 across all metrics.
+
+`Python` `Apache Spark` `Hadoop/HDFS` `NLP` `TF-IDF` `Word2Vec` `Decision Tree` `Big Data`
+
 ### 📊 Superstore Sales EDA & BI Dashboard
 > End-to-end EDA pipeline on a retail dataset with a dynamic Streamlit dashboard featuring multi-filter real-time business slicing — replicating a professional BI reporting environment.
 
@@ -61,7 +66,7 @@
 ## 🎓 Education
 
 - **MSc IT with Data Analytics** — University of the West of Scotland *(2025–2026, Expected)*
-- **BEng Computer Science (Big Data Analytics)** — Don Bosco Institute of Technology *(2018–2022)*
+- **BEng Computer Science (Big Data Analytics)** — Don Bosco Institute of Technology (VTU) *(2018–2022)*
 
 ---
 

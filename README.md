@@ -47,7 +47,7 @@
 `Python` `Scikit-learn` `TensorFlow` `Pandas` `Jupyter` `Time-Series` `Deep Learning`
 
 ### 🧪 [COVID-19 Tweet Sentiment Analysis — EID3 in Apache Spark](https://github.com/Riyan393/Data-Analysis-Project2)
-> BEng Final Year Project — Built a novel Enhanced ID3 (EID3) decision tree classifier in a distributed Apache Spark/HDFS environment to classify COVID-19 tweets by sentiment. **Achieved 88.82% accuracy**, outperforming KNN, SVM, Logistic Regression, and standard ID3.
+> Built a novel Enhanced ID3 (EID3) decision tree classifier in a distributed Apache Spark/HDFS environment to classify COVID-19 tweets by sentiment. **Achieved 88.82% accuracy**, outperforming KNN, SVM, Logistic Regression, and standard ID3.
 
 `Python` `Apache Spark` `Hadoop/HDFS` `NLP` `TF-IDF` `Word2Vec` `Decision Tree` `Big Data`
 
